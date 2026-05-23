@@ -1,0 +1,40 @@
+{
+  "name": "playwright-master-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant Playwright TypeScript automation framework template. Rename appA/appB/appC/appD to your real product/brand names.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:appA": "playwright test --project=appA",
+    "test:appB": "playwright test --project=appB",
+    "test:appC": "playwright test --project=appC",
+    "test:appD": "playwright test --project=appD",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.9.0",
+    "@typescript-eslint/eslint-plugin": "^8.14.0",
+    "@typescript-eslint/parser": "^8.14.0",
+    "dotenv": "^16.4.5",
+    "eslint": "^9.15.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

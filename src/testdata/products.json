@@ -1,0 +1,9 @@
+{
+  "featured": [
+    { "sku": "SKU-001", "name": "Sample Product A", "price": 19.99 },
+    { "sku": "SKU-002", "name": "Sample Product B", "price": 29.99 },
+    { "sku": "SKU-003", "name": "Sample Product C", "price": 49.99 }
+  ],
+  "outOfStock": [{ "sku": "SKU-OOS", "name": "Out-of-stock Item", "price": 9.99 }],
+  "searchTerms": ["sample", "product", "test"]
+}
